@@ -7,8 +7,8 @@ test-time guidance from (i) a differentiable danger objective, (ii) a Social Val
 Orientation (SVO) term that sets the *interaction style* of the pair, and (iii) a hard
 kinematic projection that keeps every generated trajectory feasible.
 
-Paper: *Safety-Critical Scenario Generation with Time-varying Behavioural Characteristics
-and Interactions* — Wenjing Zhao, Xiao Yi, Dezong Zhao, Zixuan Huang, Xidong Yan,
+Paper: *Scenario Generation with Time-varying Behavioural Characteristics and
+Interactions* — Wenjing Zhao, Xiao Yi, Dezong Zhao, Zixuan Huang, Xidong Yan,
 Irfanullah Khan, David Flynn, Phil Greening. **Under review.**
 
 ## What this repository contains
