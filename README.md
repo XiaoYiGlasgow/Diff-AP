@@ -9,7 +9,7 @@ kinematic projection that keeps every generated trajectory feasible.
 
 Paper: *Scenario Generation with Time-varying Behavioural Characteristics and
 Interactions* — Wenjing Zhao, Xiao Yi, Dezong Zhao, Zixuan Huang, Xidong Yan,
-Irfanullah Khan, David Flynn, Phil Greening. **Under review.**
+Irfanullah Khan, David Flynn, Phil Greening.
 
 ## What this repository contains
 
