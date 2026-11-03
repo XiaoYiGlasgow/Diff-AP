@@ -1,0 +1,32 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Model weights are not distributed with this repository (see README)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# nuPlan-derived data is not redistributable (see docs/DATA.md)
+data/
+eval_results/
+outputs/
+*.pkl
+*.npz
+*.db
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
