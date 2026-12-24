@@ -11,6 +11,21 @@ Paper: *Scenario Generation with Time-varying Behavioural Characteristics and
 Interactions* — Wenjing Zhao, Xiao Yi, Dezong Zhao, Zixuan Huang, Xidong Yan,
 Irfanullah Khan, David Flynn.
 
+## Scenario demos
+
+Three examples from the paper show the generated ego and key-agent trajectories
+alongside their time-varying SVO angles. Click a preview to open the full MP4.
+
+| Oncoming near miss | Same-direction near miss | Slow key-agent collision |
+| --- | --- | --- |
+| [![Oncoming near miss](docs/media/oncoming-near-miss.gif)](docs/media/oncoming-near-miss.mp4) | [![Same-direction near miss](docs/media/same-direction-near-miss.gif)](docs/media/same-direction-near-miss.mp4) | [![Slow key-agent collision](docs/media/slow-key-agent-collision.gif)](docs/media/slow-key-agent-collision.mp4) |
+
+The demos combine Diff-AP trajectories with map and background-traffic
+visualisations adapted from the [nuPlan dataset](https://www.nuscenes.org/nuplan)
+(© Motional). The MP4s and GIF previews are shared under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
+subject to the [nuPlan Terms of Use](https://www.nuscenes.org/terms-of-use).
+
 ## What this repository contains
 
 Everything needed to train the model, generate scenarios, and reproduce the paper's
@@ -117,8 +132,8 @@ CUDA_VISIBLE_DEVICES=0 python scripts/eval_v10_threeway_closesubset.py
 
 - **Model weights.** Not distributed. Training the main configuration takes about
   19 hours on three NVIDIA RTX A6000 cards; `docs/REPRODUCE.md` states the settings.
-- **Data.** nuPlan is released under its own non-commercial licence and we do not
-  redistribute it or anything derived from it. Obtain nuPlan from
+- **Data.** nuPlan is released under its own non-commercial licence and the repository does not
+  distribute dataset files or preprocessed training data. Obtain nuPlan from
   [nuplan.org](https://www.nuscenes.org/nuplan) and run the preprocessing pipeline;
   `docs/DATA.md` documents each stage and its filtering criteria.
 
