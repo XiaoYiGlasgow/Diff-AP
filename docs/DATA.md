@@ -1,6 +1,6 @@
 # Building the dataset
 
-Diff-SVO trains on ego–key-agent pairs extracted from nuPlan. We do not redistribute
+Diff-AP trains on ego–key-agent pairs extracted from nuPlan. We do not redistribute
 nuPlan or anything derived from it, so the dataset has to be rebuilt locally. This
 document records every stage and its filtering criteria so the counts can be checked.
 

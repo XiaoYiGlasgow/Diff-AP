@@ -1,6 +1,6 @@
-# Diff-SVO
+# Diff-AP
 
-Reference implementation of **Diff-SVO**, a diffusion-based generator for controllable
+Reference implementation of **Diff-AP**, a diffusion-based generator for controllable
 safety-critical driving scenarios that preserves behavioural and physical plausibility.
 The method couples a conditional DDPM over the joint ego–key-agent future with
 test-time guidance from (i) a differentiable danger objective, (ii) a Social Value
