@@ -1,0 +1,12 @@
+Diff-AP benchmark scenes
+
+The files in this directory are adapted from the nuPlan dataset v1.1 (train_pittsburgh
+split), (c) Motional AD Inc., https://www.nuscenes.org/nuplan.
+
+Changes: 367 scenarios were selected; ego, key-agent, surrounding-agent and lane
+geometry was extracted, transformed to the ego frame and stored as trajectory pairs
+and 12-dimensional polyline features.
+
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) together with the
+nuPlan Terms of Use (https://www.nuscenes.org/terms-of-use).
