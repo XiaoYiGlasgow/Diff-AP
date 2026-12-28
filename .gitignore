@@ -1,0 +1,35 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Weights and benchmark scenes come from the artifacts archive (see README)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+diffap_artifacts_*.tar.gz
+
+# Local data and run outputs
+data/
+eval_results/
+outputs/
+*.pkl
+*.npz
+!results/**/*.npz
+*.db
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

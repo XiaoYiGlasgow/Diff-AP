@@ -1,0 +1,23 @@
+# Runtime dependencies of nuplan-devkit, whose setup.py declares none.
+# Install after `pip install -e ../nuplan-devkit`.
+numpy<2.0
+aioboto3
+aiofiles
+boto3
+cachetools
+Fiona
+geopandas>=0.12.1
+opencv-python<=4.5.1.48
+psutil
+pyarrow
+pyogrio
+pyquaternion
+pytest
+rasterio
+requests
+retry
+Rtree
+Shapely>=2.0.0
+SQLAlchemy==1.4.27
+tqdm
+ujson

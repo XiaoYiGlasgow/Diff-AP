@@ -1,0 +1,18 @@
+# Diff-AP: tested with Python 3.9, CUDA 11.8 and NVIDIA RTX A6000.
+#
+# Install PyTorch and PyTorch Geometric for your CUDA build first, e.g.
+#   pip install torch==2.0.1+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+#   pip install torch_geometric==2.6.1
+#
+# nuplan-devkit and its dependencies are installed separately:
+#   git clone https://github.com/motional/nuplan-devkit ../nuplan-devkit
+#   pip install -e ../nuplan-devkit
+#   pip install -r requirements-nuplan.txt
+
+torch==2.0.1
+torch_geometric==2.6.1
+numpy>=1.23,<2.0
+scipy>=1.9
+pandas>=1.5
+tqdm>=4.64
+matplotlib>=3.6
